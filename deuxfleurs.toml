@@ -16,7 +16,7 @@ Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
 from = "/publications/2026-11-23-recommendations-de-la-cnil-sur-les-pixel-de-suivi-dans-les-emails/index.html"
-to = "/publications/2026-11-23-recommandations-de-la-cnil-sur-les-pixel-de-suivi-dans-les-emails/"
+to = "/publications/2026-11-23-pixels-de-suivi/"
 
 [[redirects]]
 from = "/publications/2022-05-09-qualite-frontend-a-la-recherche-du-aaa/index.html"
@@ -41,6 +41,10 @@ to = "/equipe/olivia-simonet/publications/"
 [[redirects]]
 from = "/actualites/masterclass/index.html"
 to = "/publications/masterclass/"
+
+[[redirects]]
+from = "/publications/2026-11-23-recommandations-de-la-cnil-sur-les-pixel-de-suivi-dans-les-emails/index.html"
+to = "/publications/2026-11-23-pixels-de-suivi/"
 
 [[redirects]]
 from = "/actualites/points-de-vue/index.html"
